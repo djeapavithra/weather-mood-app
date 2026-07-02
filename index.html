@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Mood App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌦 Weather Mood App</h1>
+
+    <div id="dateTime"></div>
+
+    <button id="themeBtn">🌙 Dark Mode</button>
+
+    <div class="search-box">
+
+        <input type="text" id="city" placeholder="Enter City Name">
+
+        <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+    <button id="locationBtn">📍 Use My Location</button>
+
+    <p id="loading" style="display:none;">
+        🔄 Searching Weather...
+    </p>
+
+    <div class="weather-card">
+
+        <div id="weatherIcon">🌤</div>
+
+        <h2 id="temperature">--°C</h2>
+
+        <h3 id="cityName">City Name</h3>
+
+        <p id="description">Weather Description</p>
+
+        <div class="details">
+
+            <p>💧 Humidity:
+                <span id="humidity">--</span>%
+            </p>
+
+            <p>💨 Wind:
+                <span id="wind">--</span> km/h
+            </p>
+
+            <p>🌡 Pressure:
+                <span id="pressure">--</span> hPa
+            </p>
+
+        </div>
+
+        <div class="mood">
+
+            <h2>Today's Mood</h2>
+
+            <div id="moodIcon">😊</div>
+
+            <p id="moodText">
+                Search a city to know your mood.
+            </p>
+
+        </div>
+
+        <div class="recent-searches">
+
+            <h3>Recent Searches</h3>
+
+            <ul id="recentList"></ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
